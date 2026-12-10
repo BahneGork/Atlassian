@@ -2685,19 +2685,128 @@
   }
  },
  "people": {
-  "nibar-brassbit": {
-   "name": "Nibar Brassbit",
+  "clarabel-lancaster": {
+   "name": "Clarabel Lancaster",
+   "place": null,
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "Human",
+   "social": "",
+   "role": "War cleric af Mielikki",
+   "aliases": [
+    "Clarabel Lancaster",
+    "Clarabel",
+    "Clara"
+   ],
+   "factions": [
+    "astley-avengers"
+   ],
+   "sessions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    20.5,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "pc": true,
+   "statusNote": "",
+   "origin": "astley",
+   "period": [
+    1,
+    null
+   ]
+  },
+  "isilme": {
+   "name": "Isilme",
+   "place": null,
+   "stance": "ally",
+   "dead": true,
+   "status": "dead",
+   "race": "Elf",
+   "social": "",
+   "role": "Druid (Circle of the Moon)",
+   "aliases": [],
+   "factions": [
+    "astley-avengers"
+   ],
+   "sessions": [
+    20.5,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "pc": true,
+   "statusNote": "",
+   "origin": null,
+   "period": [
+    20.5,
+    27
+   ]
+  },
+  "winston-wildwood": {
+   "name": "Winston Wildwood",
    "place": null,
    "stance": "ally",
    "dead": false,
    "status": "",
    "race": "Gnome",
    "social": "",
-   "role": "Wizard (Evoker)",
+   "role": "Fighter (Battlemaster), ridder af Queensguarden",
    "aliases": [
-    "Nibar"
+    "winston",
+    "Sir Winston",
+    "Sir Wildwood"
    ],
    "factions": [
+    "the-queensguard",
     "astley-avengers"
    ],
    "sessions": [
@@ -2836,57 +2945,17 @@
     46
    ]
   },
-  "viktor-baigorri": {
-   "name": "Viktor Baigorri",
+  "nibar-brassbit": {
+   "name": "Nibar Brassbit",
    "place": null,
    "stance": "ally",
    "dead": false,
    "status": "",
-   "race": "Human",
+   "race": "Gnome",
    "social": "",
-   "role": "Fighter (Eldritch Knight) / Wizard",
+   "role": "Wizard (Evoker)",
    "aliases": [
-    "Viktor",
-    "Victor",
-    "Viktor Baigorri"
-   ],
-   "factions": [
-    "astley-avengers",
-    "azur-ordenen"
-   ],
-   "sessions": [
-    36,
-    37,
-    39,
-    40,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47
-   ],
-   "pc": true,
-   "statusNote": "",
-   "origin": "region:botreaux",
-   "period": [
-    36,
-    null
-   ]
-  },
-  "clarabel-lancaster": {
-   "name": "Clarabel Lancaster",
-   "place": null,
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "Human",
-   "social": "",
-   "role": "War cleric af Mielikki",
-   "aliases": [
-    "Clarabel Lancaster",
-    "Clarabel",
-    "Clara"
+    "Nibar"
    ],
    "factions": [
     "astley-avengers"
@@ -2930,10 +2999,8 @@
     35,
     36,
     37,
-    38,
     39,
     40,
-    41,
     42,
     43,
     44,
@@ -2949,34 +3016,42 @@
     null
    ]
   },
-  "fritte": {
-   "name": "Fritte",
+  "viktor-baigorri": {
+   "name": "Viktor Baigorri",
    "place": null,
    "stance": "ally",
    "dead": false,
-   "status": "active",
+   "status": "",
    "race": "Human",
    "social": "",
-   "role": "Rogue",
+   "role": "Fighter (Eldritch Knight) / Wizard",
    "aliases": [
-    "Fritte"
+    "Viktor",
+    "Victor",
+    "Viktor Baigorri"
    ],
-   "factions": [],
+   "factions": [
+    "astley-avengers",
+    "azur-ordenen"
+   ],
    "sessions": [
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19
+    36,
+    37,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
    ],
    "pc": true,
    "statusNote": "",
-   "origin": null,
+   "origin": "region:botreaux",
    "period": [
-    13,
-    19
+    36,
+    null
    ]
   },
   "bjorn-of-nordheim": {
@@ -3017,35 +3092,34 @@
     28
    ]
   },
-  "isilme": {
-   "name": "Isilme",
+  "fritte": {
+   "name": "Fritte",
    "place": null,
    "stance": "ally",
-   "dead": true,
-   "status": "dead",
-   "race": "Elf",
+   "dead": false,
+   "status": "active",
+   "race": "Human",
    "social": "",
-   "role": "Druid (Circle of the Moon)",
-   "aliases": [],
-   "factions": [
-    "astley-avengers"
+   "role": "Rogue",
+   "aliases": [
+    "Fritte"
    ],
+   "factions": [],
    "sessions": [
-    20.5,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
    ],
    "pc": true,
    "statusNote": "",
    "origin": null,
    "period": [
-    20.5,
-    27
+    13,
+    19
    ]
   },
   "vargoth-sul": {
@@ -3099,291 +3173,51 @@
     27
    ]
   },
-  "winston-wildwood": {
-   "name": "Winston Wildwood",
-   "place": null,
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "Gnome",
-   "social": "",
-   "role": "Fighter (Battlemaster), ridder af Queensguarden",
-   "aliases": [
-    "winston",
-    "Sir Winston",
-    "Sir Wildwood"
-   ],
-   "factions": [
-    "the-queensguard",
-    "astley-avengers"
-   ],
-   "sessions": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    20.5,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    39,
-    40,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47
-   ],
-   "pc": true,
-   "statusNote": "",
-   "origin": "astley",
-   "period": [
-    1,
-    null
-   ]
-  },
-  "lord-adelston-magdova": {
-   "name": "Lord Adelston Magdova",
-   "place": "stirling",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "noble",
-   "role": "noble, lord",
-   "aliases": [
-    "Lord Magdova",
-    "Adelston Magdova"
-   ],
-   "factions": [
-    "house-magdova",
-    "astley-avengers"
-   ],
-   "sessions": [
-    38
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "clara-lassen": {
-   "name": "Clara Lassen",
-   "place": "colville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "apprentice",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "baron-zhaarko-af-eresby": {
-   "name": "Baron Zhaarko af Eresby",
+  "lord-commander-of-the-queensguard": {
+   "name": "Lord Commander of the Queensguard",
    "place": null,
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "",
-   "role": "Noble, Baron",
+   "social": "lord",
+   "role": "military",
    "aliases": [],
    "factions": [
-    "court-of-baron-zhaarko"
+    "the-queensguard"
    ],
    "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "petyr-gottmann": {
-   "name": "Petyr Gottmann",
-   "place": "mistville",
+  "ellin-thalor": {
+   "name": "Ellin Thalor",
+   "place": null,
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "elf",
+   "social": "faction",
+   "role": "",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lallana-bortreaux": {
+   "name": "Lallana Bortreaux",
+   "place": "astley",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Marskal",
+   "role": "Noble",
    "aliases": [],
    "factions": [],
    "sessions": [
-    5
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "kaelen": {
-   "name": "Kaelen",
-   "place": "port-drakkan",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "officer",
-   "role": "military",
-   "aliases": [
-    "Kaelen",
-    "sky kaptajn Kaelen"
-   ],
-   "factions": [],
-   "sessions": [
-    40,
-    42
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "kobold": {
-   "name": "Kobold",
-   "place": "dark-gem",
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "kobold",
-   "social": "commoner",
-   "role": "commoner",
-   "aliases": [],
-   "factions": [
-    "dark-gem-klanen"
-   ],
-   "sessions": [
-    1,
-    2,
-    8,
-    44
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "valo": {
-   "name": "Valo",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "criminal",
-   "role": "commoner",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    21
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "de-aeldste": {
-   "name": "De Ældste",
-   "place": "dvaerge-haller",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "royalty",
-   "role": "scholar",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    20,
-    27,
-    47
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "den-store-stemme": {
-   "name": "den store stemme",
-   "place": "dark-gem",
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "kobold",
-   "social": "lord",
-   "role": "antagonist, shaman",
-   "aliases": [],
-   "factions": [
-    "dark-gem-klanen"
-   ],
-   "sessions": [
-    1,
-    7,
-    8
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "tizzelspark": {
-   "name": "Tizzelspark",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "gnome",
-   "social": "merchant",
-   "role": "merchant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    7
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "vagtkaptajn-samuel": {
-   "name": "Vagtkaptajn Samuel",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "officer",
-   "role": "military",
-   "aliases": [
-    "Vagtkaptajn Samuels",
-    "Samuel",
-    "Samuels"
-   ],
-   "factions": [
-    "astley-byvagt"
-   ],
-   "sessions": [
-    17,
-    41
+    20
    ],
    "pc": false,
    "statusNote": ""
@@ -3407,22 +3241,132 @@
    "pc": false,
    "statusNote": ""
   },
-  "mishakal": {
-   "name": "Mishakal",
+  "rocielle-de-ang-l": {
+   "name": "Rocielle De angél",
+   "place": "astley",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-rupert-solarson": {
+   "name": "Lord Rupert Solarson",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "merita-verplex": {
+   "name": "Merita Verplex",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "skjoldungerne"
+   ],
+   "sessions": [
+    38
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "skarn": {
+   "name": "Skarn",
    "place": null,
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Gudinde",
-   "aliases": [
-    "Mishakals"
-   ],
+   "role": "",
+   "aliases": [],
    "factions": [],
    "sessions": [
-    39,
-    48
+    26
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "fafnir": {
+   "name": "Fafnir",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "dwarf",
+   "social": "commoner",
+   "role": "resistance, military",
+   "aliases": [],
+   "factions": [
+    "fafnirs-gruppe"
+   ],
+   "sessions": [
+    7,
+    8,
+    12,
+    17,
+    20,
+    44,
+    46
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "merelda": {
+   "name": "Merelda",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "scholar",
+   "aliases": [],
+   "factions": [
+    "azur-ordenen"
+   ],
+   "sessions": [
+    7,
+    8
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "de-aeldste": {
+   "name": "De Ældste",
+   "place": "dvaerge-haller",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "royalty",
+   "role": "scholar",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    20,
+    27,
+    47
    ],
    "pc": false,
    "statusNote": ""
@@ -3449,15 +3393,233 @@
    "pc": false,
    "statusNote": ""
   },
-  "lord-steffan-blast-fingers": {
-   "name": "Lord Steffan blast fingers",
+  "malkesa": {
+   "name": "Malkesa",
+   "place": null,
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "marilith",
+   "social": "unspecified",
+   "role": "unknown",
+   "aliases": [
+    "Malkessa",
+    "Marilithen"
+   ],
+   "factions": [],
+   "sessions": [
+    49
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-marshal-viggo-trenten": {
+   "name": "Lord Marshal Viggo Trenten",
    "place": null,
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "human",
+   "social": "officer",
+   "role": "military",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-lady-of-the-coin": {
+   "name": "Lord-lady of the Coin",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
    "social": "lord",
-   "role": "nobility",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "hjarnak-icebone": {
+   "name": "Hjarnak Icebone",
+   "place": "region:nordheim",
+   "stance": "enemy",
+   "dead": true,
+   "status": "dead",
+   "race": "half-giant",
+   "social": "lord",
+   "role": "antagonist, military",
+   "aliases": [],
+   "factions": [
+    "frost-giant-clan"
+   ],
+   "sessions": [
+    34
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "merryn-foehammer": {
+   "name": "Merryn Foehammer",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "dwarf",
+   "social": "",
+   "role": "Innkeeper",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    5
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "marskal-henry-willsfort": {
+   "name": "Marskal Henry Willsfort",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "officer",
+   "role": "military",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "maelar": {
+   "name": "Maelar",
+   "place": "soltraeet",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "priest",
+   "role": "religious",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    41
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "elvira": {
+   "name": "Elvira",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "merchant, commoner",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    17,
+    18,
+    19
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-magnus-flamehand": {
+   "name": "Lord Magnus Flamehand",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "lord",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "vaelon-dunmere": {
+   "name": "Vaelon Dunmere",
+   "place": "kegville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Patron",
+   "aliases": [
+    "Vaelon",
+    "Dunmere"
+   ],
+   "factions": [],
+   "sessions": [
+    1,
+    2,
+    43
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "hofmesteren": {
+   "name": "Hofmesteren",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "fiend (vildsvin)",
+   "social": "unspecified",
+   "role": "servant",
+   "aliases": [
+    "Hofmesteren i Spirenes hus",
+    "Det fede svin"
+   ],
+   "factions": [],
+   "sessions": [
+    48,
+    49
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "erika-songfelt": {
+   "name": "Erika Songfelt",
+   "place": "feywood",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "ridderne-af-blodrosen"
+   ],
+   "sessions": [
+    9
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "maria": {
+   "name": "Maria",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "servant",
    "aliases": [],
    "factions": [],
    "sessions": [
@@ -3466,27 +3628,104 @@
    "pc": false,
    "statusNote": ""
   },
-  "baronesse-avalande": {
-   "name": "Baronesse Avalande",
-   "place": "region:welles",
+  "lizzie-gottmann": {
+   "name": "Lizzie Gottmann",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Barmaid",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "hakan": {
+   "name": "Håkan",
+   "place": "vinterskov",
    "stance": "ally",
    "dead": false,
-   "status": "missing",
+   "status": "",
    "race": "human",
-   "social": "baron",
-   "role": "nobility, resistance",
-   "aliases": [
-    "Baronessen",
-    "Avalande"
+   "social": "commoner",
+   "role": "commoner",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    13
    ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "egil-nordlys": {
+   "name": "Egil Nordlys",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Militia",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-chaptermaster-cerilian-archhold": {
+   "name": "Lord Chaptermaster Cerilian Archhold",
+   "place": "anaksa",
+   "stance": "ally",
+   "dead": true,
+   "status": "dead",
+   "race": "human",
+   "social": "lord",
+   "role": "military, religious",
+   "aliases": [],
    "factions": [
-    "azur-ordenen"
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "marie-louise-duvall-af-miragehill": {
+   "name": "Marie Louise Duvall af Miragehill",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "",
+   "aliases": [],
+   "factions": [
+    "court-of-baron-zhaarko"
    ],
    "sessions": [
     1,
-    2,
-    7,
-    8
+    2
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lucious-vormend": {
+   "name": "Lucious Vormend",
+   "place": "feywood",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "officer",
+   "role": "military",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    9,
+    10
    ],
    "pc": false,
    "statusNote": ""
@@ -3505,74 +3744,6 @@
     "the-queensguard"
    ],
    "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-commander-of-the-queensguard": {
-   "name": "Lord Commander of the Queensguard",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "lord",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-valencia": {
-   "name": "Lord Valencia",
-   "place": "region:valence",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "baron",
-   "role": "nobility",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "constance-fortright": {
-   "name": "Constance Fortright",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Smed",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    5
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "vallis": {
-   "name": "Vallis",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "servant",
-   "role": "servant",
-   "aliases": [],
-   "factions": [
-    "house-de-evers"
-   ],
-   "sessions": [
-    5
-   ],
    "pc": false,
    "statusNote": ""
   },
@@ -3597,323 +3768,6 @@
    "pc": false,
    "statusNote": ""
   },
-  "sir-zamal-helheim": {
-   "name": "Sir Zamal Helheim",
-   "place": null,
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "archibald-oddball": {
-   "name": "Archibald Oddball",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Merchant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    5
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lallana-bortreaux": {
-   "name": "Lallana Bortreaux",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Noble",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    20
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "elvira": {
-   "name": "Elvira",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "merchant, commoner",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    17,
-    18,
-    19
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "tyra-volkmarr": {
-   "name": "Tyra volkmarr",
-   "place": "paladine-bibliotek",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "dwarf",
-   "social": "priest",
-   "role": "religious",
-   "aliases": [],
-   "factions": [
-    "bahamuts-tilhaengere"
-   ],
-   "sessions": [
-    9
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "maelar": {
-   "name": "Maelar",
-   "place": "soltraeet",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "priest",
-   "role": "religious",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    41
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "danica-dawnspire": {
-   "name": "Danica Dawnspire",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "priest",
-   "role": "religious",
-   "aliases": [],
-   "factions": [
-    "dawnspire-family"
-   ],
-   "sessions": [
-    20
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "urza": {
-   "name": "Urza",
-   "place": "knoglestammens-huler",
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "priest",
-   "role": "shaman, antagonist",
-   "aliases": [],
-   "factions": [
-    "knoglestammen"
-   ],
-   "sessions": [
-    26,
-    27
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "brokus-nevertin": {
-   "name": "Brokus Nevertin",
-   "place": "colville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "unspecified",
-   "role": "official",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "merita-verplex": {
-   "name": "Merita Verplex",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "skjoldungerne"
-   ],
-   "sessions": [
-    38
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "seiran": {
-   "name": "Seiran",
-   "place": "grondalen",
-   "stance": "ally",
-   "dead": false,
-   "status": "missing",
-   "race": "human",
-   "social": "priest",
-   "role": "druid",
-   "aliases": [],
-   "factions": [
-    "mielikki-tilhaengere"
-   ],
-   "sessions": [
-    13
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lady-lucille-vitano": {
-   "name": "Lady lucille vitano",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Noble",
-   "aliases": [],
-   "factions": [
-    "opal-kulten"
-   ],
-   "sessions": [
-    19
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "blackwing": {
-   "name": "blackwing",
-   "place": "port-drakkan",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "commoner",
-   "role": "commoner",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    40
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "anders-lassen": {
-   "name": "Anders Lassen",
-   "place": "colville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "merchant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "overhovdingen-hrothgar": {
-   "name": "Overhøvdingen Hrothgar",
-   "place": null,
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "military, nobility",
-   "aliases": [],
-   "factions": [
-    "warpaw-stammen",
-    "slette-folket"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "mecina": {
-   "name": "Mecina",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "verner-mistvale": {
-   "name": "Verner Mistvale",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Borgmester, Merchant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "kasimer-leitner": {
-   "name": "Kasimer Leitner",
-   "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility",
-   "aliases": [],
-   "factions": [
-    "house-leitner",
-    "house-magdova"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
   "illyria-starmantle": {
    "name": "Illyria Starmantle",
    "place": "kolitan",
@@ -3933,190 +3787,90 @@
    "pc": false,
    "statusNote": ""
   },
-  "celedrial-keeper-of-mielikki-suntree": {
-   "name": "Celedrial keeper of mielikki suntree",
-   "place": "soltraeet",
+  "eldrak": {
+   "name": "Eldrak",
+   "place": null,
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "deity",
+   "role": "religious",
+   "aliases": [],
+   "factions": [
+    "druid-circles"
+   ],
+   "sessions": [
+    25
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "saren-valensia": {
+   "name": "Saren Valensia",
+   "place": "astley",
    "stance": "ally",
    "dead": false,
    "status": "",
-   "race": "hybrid",
-   "social": "priest",
-   "role": "druid, religious",
-   "aliases": [
-    "Celedrial",
-    "Celedriels"
+   "race": "",
+   "social": "knight",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
    ],
-   "factions": [],
    "sessions": [
-    7,
-    9,
-    12,
-    17,
-    41,
     46
    ],
    "pc": false,
    "statusNote": ""
   },
-  "lord-helmuth-de-valencia": {
-   "name": "Lord Helmuth de Valencia",
-   "place": "mortimor",
-   "stance": "neutral",
+  "hjalmer-dynn": {
+   "name": "Hjalmer Dynn",
+   "place": "mistville",
+   "stance": "unknown",
    "dead": false,
    "status": "",
-   "race": "human",
-   "social": "baron",
-   "role": "nobility",
+   "race": "",
+   "social": "",
+   "role": "Militia",
    "aliases": [],
    "factions": [],
    "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "merryn-foehammer": {
-   "name": "Merryn Foehammer",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "dwarf",
-   "social": "",
-   "role": "Innkeeper",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    5
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "amit-antuu": {
-   "name": "Amit AnTuu",
+  "azul": {
+   "name": "Azul",
    "place": null,
-   "stance": "unknown",
+   "stance": "ally",
    "dead": false,
    "status": "",
-   "race": "",
-   "social": "",
-   "role": "Nomade, Chieftain",
+   "race": "human",
+   "social": "commoner",
+   "role": "military",
    "aliases": [],
-   "factions": [],
+   "factions": [
+    "zazmir-stamme"
+   ],
    "sessions": [
     3
    ],
    "pc": false,
    "statusNote": ""
   },
-  "mastersergeant-of-arms": {
-   "name": "Mastersergeant of arms",
+  "voldumand-den-tredje": {
+   "name": "Voldumand den tredje",
    "place": null,
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "officer",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "duvall": {
-   "name": "Duvall",
-   "place": "miragehill",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "spy, scholar",
-   "aliases": [],
-   "factions": [
-    "the-sentinel"
-   ],
-   "sessions": [
-    1,
-    2
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "edmund-af-vitano": {
-   "name": "Edmund af Vitano",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "religious, nobility",
-   "aliases": [
-    "Lord Vitano",
-    "Edmund Vitano",
-    "Sir Edmund af Vitano"
-   ],
-   "factions": [
-    "adelhuset-vitano",
-    "bahamuts-tilhaengere"
-   ],
-   "sessions": [
-    12,
-    17,
-    20,
-    38,
-    46
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "dolph-leitner": {
-   "name": "Dolph Leitner",
-   "place": "astley",
-   "stance": "enemy",
-   "dead": true,
-   "status": "dead",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility, antagonist",
-   "aliases": [],
-   "factions": [
-    "house-leitner"
-   ],
-   "sessions": [
-    38
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "jarek-de-guille": {
-   "name": "Jarek De Guille",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
    "social": "unknown",
-   "role": "military",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "imale-shawn": {
-   "name": "Imale shawn",
-   "place": "vinterspiret",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "dragonborn",
-   "social": "unknown",
-   "role": "",
+   "role": "scholar",
    "aliases": [
-    "Imale shawn"
+    "Voldumand den tredje",
+    "Voldumand III"
    ],
    "factions": [],
    "sessions": [
@@ -4125,55 +3879,25 @@
    "pc": false,
    "statusNote": ""
   },
-  "vagtkaptajn-ved-nord-distriktet-i-astley": {
-   "name": "Vagtkaptajn ved Nord distriktet i Astley",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "officer",
-   "role": "military, religious",
-   "aliases": [],
-   "factions": [
-    "astley-byvagt",
-    "bahamuts-tilhaengere"
-   ],
-   "sessions": [
-    12
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "erik-leitner": {
-   "name": "Erik Leitner",
-   "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility, antagonist",
-   "aliases": [],
-   "factions": [
-    "house-leitner"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "tani-ebonheart": {
-   "name": "Tani Ebonheart",
-   "place": "astley",
+  "niam-nidvig": {
+   "name": "Niam Nidvig",
+   "place": "colville",
    "stance": "unknown",
    "dead": false,
    "status": "",
-   "race": "",
-   "social": "",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
+   "race": "human",
+   "social": "commoner",
+   "role": "informant",
+   "aliases": [
+    "Nidvig"
+   ],
+   "factions": [
+    "nidvig-familien"
+   ],
+   "sessions": [
+    47,
+    48
+   ],
    "pc": false,
    "statusNote": ""
   },
@@ -4196,73 +3920,45 @@
    "pc": false,
    "statusNote": ""
   },
-  "hertug-robert-de-ros": {
-   "name": "Hertug Robert De Ros",
-   "place": "wolfenburg",
+  "swinson": {
+   "name": "Swinson",
+   "place": "region:nordheim",
    "stance": "neutral",
    "dead": false,
    "status": "",
    "race": "human",
-   "social": "duke",
-   "role": "nobility",
-   "aliases": [
-    "Hertug De Ros"
+   "social": "commoner",
+   "role": "commoner",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    20
    ],
-   "factions": [
-    "familien-botreaux"
-   ],
-   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "lord-chaptermaster-cerilian-archhold": {
-   "name": "Lord Chaptermaster Cerilian Archhold",
-   "place": "anaksa",
+  "assana-lemieux": {
+   "name": "Assana Lemieux",
+   "place": "astley",
    "stance": "ally",
    "dead": true,
    "status": "dead",
    "race": "human",
-   "social": "lord",
-   "role": "military, religious",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
+   "social": "merchant",
+   "role": "merchant",
+   "aliases": [
+    "Assana Lemiuex",
+    "Frøken Lemieux"
    ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "den-aeldre-veteran": {
-   "name": "den ældre veteran",
-   "place": "region:eresby",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "military",
-   "aliases": [],
-   "factions": [],
+   "factions": [
+    "waning-moon-merchant-house",
+    "astley-avengers"
+   ],
    "sessions": [
-    1
+    20,
+    21,
+    46
    ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-lady-of-the-coin": {
-   "name": "Lord-lady of the Coin",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "lord",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
@@ -4286,35 +3982,65 @@
    "pc": false,
    "statusNote": ""
   },
-  "celia-hammerhand": {
-   "name": "Celia Hammerhånd",
-   "place": "mistville",
+  "lady-lucille-vitano": {
+   "name": "Lady lucille vitano",
+   "place": "astley",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Syerske",
+   "role": "Noble",
    "aliases": [],
-   "factions": [],
-   "sessions": [],
+   "factions": [
+    "opal-kulten"
+   ],
+   "sessions": [
+    19
+   ],
    "pc": false,
    "statusNote": ""
   },
-  "lord-of-the-keep": {
-   "name": "Lord of the Keep",
-   "place": null,
-   "stance": "unknown",
+  "kobold": {
+   "name": "Kobold",
+   "place": "dark-gem",
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "kobold",
+   "social": "commoner",
+   "role": "commoner",
+   "aliases": [],
+   "factions": [
+    "dark-gem-klanen"
+   ],
+   "sessions": [
+    1,
+    2,
+    8,
+    44
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "kaelen": {
+   "name": "Kaelen",
+   "place": "port-drakkan",
+   "stance": "ally",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "lord",
+   "social": "officer",
    "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
+   "aliases": [
+    "Kaelen",
+    "sky kaptajn Kaelen"
    ],
-   "sessions": [],
+   "factions": [],
+   "sessions": [
+    40,
+    42
+   ],
    "pc": false,
    "statusNote": ""
   },
@@ -4335,254 +4061,48 @@
    "pc": false,
    "statusNote": ""
   },
-  "cret-maart": {
-   "name": "Cret Maart",
-   "place": "kegville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "queen-neferata": {
-   "name": "Queen Neferata",
-   "place": "anaksa",
+  "archibald-oddsmoke": {
+   "name": "Archibald Oddsmoke",
+   "place": "mistville",
    "stance": "ally",
    "dead": false,
    "status": "",
-   "race": "human",
-   "social": "royalty",
-   "role": "nobility, religious",
+   "race": "gnome",
+   "social": "merchant",
+   "role": "merchant",
    "aliases": [
-    "Neferata",
-    "Nerferate",
-    "Nerferata",
-    "Dronning Neferata",
-    "Dronning af Anaksa"
+    "Archibald Oddball",
+    "Oddball"
    ],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "icefang": {
-   "name": "Icefang",
-   "place": "region:nordheim",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "item",
-   "role": "",
-   "aliases": [],
-   "factions": [
-    "frost-giant-clan"
-   ],
-   "sessions": [
-    32
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "landon-forrester": {
-   "name": "Landon Forrester",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Merchant",
-   "aliases": [],
-   "factions": [
-    "solvhanden"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "baronesse-constance-silkenfall": {
-   "name": "Baronesse Constance Silkenfall",
-   "place": "highhome",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "baron",
-   "role": "nobility",
-   "aliases": [],
    "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "sectionmaster": {
-   "name": "Sectionmaster",
-   "place": "anaksa",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Sectionmaster",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
+   "sessions": [
+    5
    ],
-   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "beril-hojmolle": {
-   "name": "Beril Højmølle",
-   "place": "astley",
+  "seiran": {
+   "name": "Seiran",
+   "place": "grondalen",
    "stance": "ally",
    "dead": false,
-   "status": "",
+   "status": "missing",
    "race": "human",
    "social": "priest",
-   "role": "religious, resistance",
+   "role": "druid",
    "aliases": [],
    "factions": [
-    "fafnirs-gruppe"
+    "mielikki-tilhaengere"
    ],
-   "sessions": [
-    7
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-rupert-solarson": {
-   "name": "Lord Rupert Solarson",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "hakan": {
-   "name": "Håkan",
-   "place": "vinterskov",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "commoner",
-   "aliases": [],
-   "factions": [],
    "sessions": [
     13
    ],
    "pc": false,
    "statusNote": ""
   },
-  "borthos-hagenhof": {
-   "name": "Borthos Hagenhof",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Finsmed",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lucious-vormend": {
-   "name": "Lucious Vormend",
-   "place": "feywood",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "officer",
-   "role": "military",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    9,
-    10
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lallana-botreaux": {
-   "name": "Lallana Botreaux",
-   "place": "region:botreaux",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility",
-   "aliases": [
-    "Lallana"
-   ],
-   "factions": [
-    "familien-botreaux"
-   ],
-   "sessions": [
-    20
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "knight-commander-of-the-house-guard": {
-   "name": "Knight Commander of the House guard",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "officer",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "maria": {
-   "name": "Maria",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "servant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    19
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "skarn": {
-   "name": "Skarn",
-   "place": null,
+  "hviskeren-i-morket": {
+   "name": "hviskeren i mørket",
+   "place": "dark-gem",
    "stance": "unknown",
    "dead": false,
    "status": "",
@@ -4592,7 +4112,7 @@
    "aliases": [],
    "factions": [],
    "sessions": [
-    26
+    1
    ],
    "pc": false,
    "statusNote": ""
@@ -4612,23 +4132,6 @@
    "factions": [],
    "sessions": [
     23
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "sippi": {
-   "name": "sippi",
-   "place": "region:nordheim",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "commoner",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    20
    ],
    "pc": false,
    "statusNote": ""
@@ -4669,19 +4172,61 @@
    "pc": false,
    "statusNote": ""
   },
-  "yasmina-antuu": {
-   "name": "Yasmina AnTuu",
+  "den-aeldre-veteran": {
+   "name": "den ældre veteran",
+   "place": "region:eresby",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "military",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    1
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "knight-commander-of-the-house-guard": {
+   "name": "Knight Commander of the House guard",
    "place": null,
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "",
-   "role": "Merchant",
+   "social": "officer",
+   "role": "military",
    "aliases": [],
-   "factions": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "baronesse-avalande": {
+   "name": "Baronesse Avalande",
+   "place": "region:welles",
+   "stance": "ally",
+   "dead": false,
+   "status": "missing",
+   "race": "human",
+   "social": "baron",
+   "role": "nobility, resistance",
+   "aliases": [
+    "Baronessen",
+    "Avalande"
+   ],
+   "factions": [
+    "azur-ordenen"
+   ],
    "sessions": [
-    3
+    1,
+    2,
+    7,
+    8
    ],
    "pc": false,
    "statusNote": ""
@@ -4703,217 +4248,46 @@
    "pc": false,
    "statusNote": ""
   },
-  "lord-fern": {
-   "name": "Lord Fern",
-   "place": "visdommens-kammer",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "lord",
-   "role": "druid, scholar",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    41,
-    44,
-    46,
-    47,
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "malkesa": {
-   "name": "Malkesa",
-   "place": null,
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "marilith",
-   "social": "unspecified",
-   "role": "unknown",
-   "aliases": [
-    "Malkessa",
-    "Marilithen"
-   ],
-   "factions": [],
-   "sessions": [
-    49
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "dvalin-hammerhand": {
-   "name": "Dvalin hammerhånd",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Skovridder",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    5
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "marskal-henry-willsfort": {
-   "name": "Marskal Henry Willsfort",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "officer",
-   "role": "military",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "szas-ramma-uconta": {
-   "name": "szas'ramma uconta",
-   "place": "vinterspiret",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "criminal",
-   "role": "spy",
-   "aliases": [
-    "szas'ramma uconta"
-   ],
-   "factions": [],
-   "sessions": [
-    42
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "daine-waymar": {
-   "name": "Daine waymar",
-   "place": "astley",
-   "stance": "ally",
-   "dead": true,
-   "status": "dead",
-   "race": "human",
-   "social": "priest",
-   "role": "religious, spy",
-   "aliases": [],
-   "factions": [
-    "pillar-of-truth"
-   ],
-   "sessions": [
-    21
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "denizar-volmar": {
-   "name": "Denizar Volmar",
+  "madam-silvara-dawnspire": {
+   "name": "Madam Silvara Dawnspire",
    "place": "astley",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Borgmester",
+   "role": "Knight",
    "aliases": [],
    "factions": [],
    "sessions": [
+    7,
+    8,
+    9,
+    12,
     20
    ],
    "pc": false,
    "statusNote": ""
   },
-  "assana-lemieux": {
-   "name": "Assana Lemieux",
-   "place": "astley",
-   "stance": "ally",
-   "dead": true,
-   "status": "dead",
-   "race": "human",
-   "social": "merchant",
-   "role": "merchant",
-   "aliases": [
-    "Assana Lemiuex",
-    "Frøken Lemieux"
-   ],
-   "factions": [
-    "waning-moon-merchant-house",
-    "astley-avengers"
-   ],
-   "sessions": [
-    20,
-    21,
-    46
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "erika-songfelt": {
-   "name": "Erika Songfelt",
-   "place": "feywood",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "ridderne-af-blodrosen"
-   ],
-   "sessions": [
-    9
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "merelda": {
-   "name": "Merelda",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "scholar",
-   "aliases": [],
-   "factions": [
-    "azur-ordenen"
-   ],
-   "sessions": [
-    7,
-    8
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-magnus-flamehand": {
-   "name": "Lord Magnus Flamehand",
-   "place": null,
+  "brokus-nevertin": {
+   "name": "Brokus Nevertin",
+   "place": "colville",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "lord",
-   "role": "military",
+   "social": "unspecified",
+   "role": "official",
    "aliases": [],
-   "factions": [
-    "the-queensguard"
+   "factions": [],
+   "sessions": [
+    48
    ],
-   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "swinson": {
-   "name": "Swinson",
+  "sippi": {
+   "name": "sippi",
    "place": "region:nordheim",
    "stance": "neutral",
    "dead": false,
@@ -4925,6 +4299,63 @@
    "factions": [],
    "sessions": [
     20
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "queen-neferata": {
+   "name": "Queen Neferata",
+   "place": "anaksa",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "royalty",
+   "role": "nobility, religious",
+   "aliases": [
+    "Neferata",
+    "Nerferate",
+    "Nerferata",
+    "Dronning Neferata",
+    "Dronning af Anaksa"
+   ],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "sectionmaster": {
+   "name": "Sectionmaster",
+   "place": "anaksa",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Sectionmaster",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "anders-lassen": {
+   "name": "Anders Lassen",
+   "place": "colville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "merchant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    48
    ],
    "pc": false,
    "statusNote": ""
@@ -4950,6 +4381,192 @@
    "pc": false,
    "statusNote": ""
   },
+  "vallis": {
+   "name": "Vallis",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "servant",
+   "role": "servant",
+   "aliases": [],
+   "factions": [
+    "house-de-evers"
+   ],
+   "sessions": [
+    5
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "duvall": {
+   "name": "Duvall",
+   "place": "miragehill",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "spy, scholar",
+   "aliases": [],
+   "factions": [
+    "the-sentinel"
+   ],
+   "sessions": [
+    1,
+    2
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "tizzelspark": {
+   "name": "Tizzelspark",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "gnome",
+   "social": "merchant",
+   "role": "merchant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    7
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-helmuth-de-valencia": {
+   "name": "Lord Helmuth de Valencia",
+   "place": "mortimor",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "baron",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "tani-ebonheart": {
+   "name": "Tani Ebonheart",
+   "place": "astley",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-valencia": {
+   "name": "Lord Valencia",
+   "place": "region:valence",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "baron",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "erik-leitner": {
+   "name": "Erik Leitner",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility, antagonist",
+   "aliases": [],
+   "factions": [
+    "house-leitner"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-steffan-blast-fingers": {
+   "name": "Lord Steffan blast fingers",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    19
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "qenes-markmoon": {
+   "name": "Qenes Markmoon",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "",
+   "role": "Innkeeper",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    5
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-lady-of-the-keep": {
+   "name": "Lord-lady of the Keep",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "lord",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "petyr-gottmann": {
+   "name": "Petyr Gottmann",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Marskal",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    5
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
   "nerrin-toftenhoj": {
    "name": "Nerrin Toftenhøj",
    "place": "mistville",
@@ -4965,124 +4582,24 @@
    "pc": false,
    "statusNote": ""
   },
-  "madam-silvara-dawnspire": {
-   "name": "Madam Silvara Dawnspire",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Knight",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    7,
-    8,
-    9,
-    12,
-    20
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "ellin-thalor": {
-   "name": "Ellin Thalor",
+  "graz-zt": {
+   "name": "Graz'zt",
    "place": null,
-   "stance": "neutral",
+   "stance": "enemy",
    "dead": false,
    "status": "",
-   "race": "elf",
-   "social": "faction",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lizzie-gottmann": {
-   "name": "Lizzie Gottmann",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Barmaid",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "rocielle-de-ang-l": {
-   "name": "Rocielle De angél",
-   "place": "astley",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "eldrak": {
-   "name": "Eldrak",
-   "place": null,
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "deity",
-   "role": "religious",
-   "aliases": [],
-   "factions": [
-    "druid-circles"
-   ],
-   "sessions": [
-    25
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "sigurd-volteman-jernnaeven": {
-   "name": "Sigurd Volteman - Jernnæven",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Kaptajn",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    20
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "voldumand-den-tredje": {
-   "name": "Voldumand den tredje",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "unknown",
-   "role": "scholar",
+   "race": "demon",
+   "social": "royalty",
+   "role": "antagonist",
    "aliases": [
-    "Voldumand den tredje",
-    "Voldumand III"
+    "Grazzt",
+    "Gra'zzt",
+    "Ærkedæmonen Gra'zzt"
    ],
    "factions": [],
    "sessions": [
-    42
+    19,
+    48
    ],
    "pc": false,
    "statusNote": ""
@@ -5104,73 +4621,52 @@
    "pc": false,
    "statusNote": ""
   },
-  "lord-chandler-virmingham": {
-   "name": "Lord Chandler Virmingham",
-   "place": null,
+  "goshitura-rockshelf": {
+   "name": "goshitura rockshelf",
+   "place": "vinterspiret",
    "stance": "unknown",
+   "dead": true,
+   "status": "dead",
+   "race": "",
+   "social": "unknown",
+   "role": "military",
+   "aliases": [
+    "goshitura rockshelf"
+   ],
+   "factions": [],
+   "sessions": [
+    42
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "hertug-robert-de-ros": {
+   "name": "Hertug Robert De Ros",
+   "place": "wolfenburg",
+   "stance": "neutral",
    "dead": false,
    "status": "",
    "race": "human",
-   "social": "lord",
-   "role": "nobility, military",
-   "aliases": [],
+   "social": "duke",
+   "role": "nobility",
+   "aliases": [
+    "Hertug De Ros"
+   ],
    "factions": [
-    "the-queensguard",
-    "solvhanden"
+    "familien-botreaux"
    ],
    "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "hjarnak-icebone": {
-   "name": "Hjarnak Icebone",
-   "place": "region:nordheim",
-   "stance": "enemy",
-   "dead": true,
-   "status": "dead",
-   "race": "half-giant",
-   "social": "lord",
-   "role": "antagonist, military",
-   "aliases": [],
-   "factions": [
-    "frost-giant-clan"
-   ],
-   "sessions": [
-    34
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "vaelon-dunmere": {
-   "name": "Vaelon Dunmere",
-   "place": "kegville",
+  "jarek-de-guille": {
+   "name": "Jarek De Guille",
+   "place": "astley",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
-   "social": "",
-   "role": "Patron",
-   "aliases": [
-    "Vaelon",
-    "Dunmere"
-   ],
-   "factions": [],
-   "sessions": [
-    1,
-    2,
-    43
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "lord-marshal-viggo-trenten": {
-   "name": "Lord Marshal Viggo Trenten",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "officer",
+   "social": "unknown",
    "role": "military",
    "aliases": [],
    "factions": [],
@@ -5178,19 +4674,138 @@
    "pc": false,
    "statusNote": ""
   },
-  "sargas-slatefist": {
-   "name": "Sargas Slatefist",
-   "place": "astley",
+  "urza": {
+   "name": "Urza",
+   "place": "knoglestammens-huler",
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "priest",
+   "role": "shaman, antagonist",
+   "aliases": [],
+   "factions": [
+    "knoglestammen"
+   ],
+   "sessions": [
+    26,
+    27
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "szas-ramma-uconta": {
+   "name": "szas'ramma uconta",
+   "place": "vinterspiret",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "criminal",
+   "role": "spy",
+   "aliases": [
+    "szas'ramma uconta"
+   ],
+   "factions": [],
+   "sessions": [
+    42
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "tyra-volkmarr": {
+   "name": "Tyra volkmarr",
+   "place": "paladine-bibliotek",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "dwarf",
+   "social": "priest",
+   "role": "religious",
+   "aliases": [],
+   "factions": [
+    "bahamuts-tilhaengere"
+   ],
+   "sessions": [
+    9
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "celedrial-keeper-of-mielikki-suntree": {
+   "name": "Celedrial keeper of mielikki suntree",
+   "place": "soltraeet",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "hybrid",
+   "social": "priest",
+   "role": "druid, religious",
+   "aliases": [
+    "Celedrial",
+    "Celedriels"
+   ],
+   "factions": [],
+   "sessions": [
+    7,
+    9,
+    12,
+    17,
+    41,
+    46
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "ulricha-leitner": {
+   "name": "Ulricha Leitner",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility, antagonist",
+   "aliases": [
+    "Ulrika Leitner"
+   ],
+   "factions": [
+    "house-leitner"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "nimrod-lavassa": {
+   "name": "Nimrod Lavassa",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "acolyte",
+   "role": "religious, informant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    48
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "constance-fortright": {
+   "name": "Constance Fortright",
+   "place": "mistville",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Kommandør",
+   "role": "Smed",
    "aliases": [],
    "factions": [],
    "sessions": [
-    20
+    5
    ],
    "pc": false,
    "statusNote": ""
@@ -5214,76 +4829,54 @@
    "pc": false,
    "statusNote": ""
   },
-  "quartermaster-of-the-hold": {
-   "name": "Quartermaster of the Hold",
-   "place": "anaksa",
+  "denizar-volmar": {
+   "name": "Denizar Volmar",
+   "place": "astley",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Quartermaster",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "qenes-markmoon": {
-   "name": "Qenes Markmoon",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "",
-   "role": "Innkeeper",
+   "role": "Borgmester",
    "aliases": [],
    "factions": [],
    "sessions": [
-    5
+    20
    ],
    "pc": false,
    "statusNote": ""
   },
-  "aegrin": {
-   "name": "Ægrin",
-   "place": "gamle-tempel",
-   "stance": "ally",
+  "baronesse-constance-silkenfall": {
+   "name": "Baronesse Constance Silkenfall",
+   "place": "highhome",
+   "stance": "neutral",
    "dead": false,
    "status": "",
-   "race": "",
-   "social": "unspecified",
-   "role": "scholar, mentor",
-   "aliases": [
-    "Nibars læremester"
-   ],
-   "factions": [
-    "azur-ordenen"
-   ],
-   "sessions": [
-    47,
-    48
-   ],
+   "race": "human",
+   "social": "baron",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "lord-lady-of-the-keep": {
-   "name": "Lord-lady of the Keep",
-   "place": null,
+  "imale-shawn": {
+   "name": "Imale shawn",
+   "place": "vinterspiret",
    "stance": "unknown",
    "dead": false,
    "status": "",
-   "race": "",
-   "social": "lord",
-   "role": "military",
-   "aliases": [],
-   "factions": [
-    "the-queensguard"
+   "race": "dragonborn",
+   "social": "unknown",
+   "role": "",
+   "aliases": [
+    "Imale shawn"
    ],
-   "sessions": [],
+   "factions": [],
+   "sessions": [
+    42
+   ],
    "pc": false,
    "statusNote": ""
   },
@@ -5296,186 +4889,6 @@
    "race": "",
    "social": "royalty",
    "role": "religious",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "hviskeren-i-morket": {
-   "name": "hviskeren i mørket",
-   "place": "dark-gem",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    1
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "tortin-mikkelborg": {
-   "name": "Tortin Mikkelborg",
-   "place": "astley",
-   "stance": "ally",
-   "dead": true,
-   "status": "dead",
-   "race": "",
-   "social": "knight",
-   "role": "military",
-   "aliases": [
-    "Tortrin"
-   ],
-   "factions": [
-    "the-queensguard"
-   ],
-   "sessions": [
-    46,
-    47
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "nimrod-lavassa": {
-   "name": "Nimrod Lavassa",
-   "place": null,
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "acolyte",
-   "role": "religious, informant",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "krugge-s-bagermester": {
-   "name": "Krugge's bagermester",
-   "place": "astley",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "merchant",
-   "role": "merchant",
-   "aliases": [
-    "Bager",
-    "Bageren"
-   ],
-   "factions": [],
-   "sessions": [
-    17,
-    18
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "ukkadin-magmahand": {
-   "name": "Ukkadin Magmahånd",
-   "place": "slatestone",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "dwarf",
-   "social": "lord",
-   "role": "religious, nobility",
-   "aliases": [],
-   "factions": [
-    "stenvogterne",
-    "bjergenes-born"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "bane": {
-   "name": "Bane",
-   "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "royalty",
-   "role": "religious",
-   "aliases": [],
-   "factions": [],
-   "sessions": [
-    28
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "jarell-flick": {
-   "name": "Jarell Flick",
-   "place": "astley",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "scholar",
-   "aliases": [
-    "Jarrell Flick",
-    "Jarrell",
-    "Jarrel",
-    "Hr. Flick",
-    "Hr.Flick"
-   ],
-   "factions": [
-    "astley-historian-society"
-   ],
-   "sessions": [
-    38,
-    41
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "den-sorte-fyrste": {
-   "name": "Den sorte fyrste",
-   "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "unspecified (tidligere dødelig)",
-   "social": "baron",
-   "role": "antagonist, merchant",
-   "aliases": [
-    "Sjælebesidderen",
-    "Den sorte handler",
-    "Den mægtige",
-    "Graz'zts højre blad",
-    "Herren i huset"
-   ],
-   "factions": [
-    "opal-kulten"
-   ],
-   "sessions": [
-    47,
-    48,
-    49
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "knight-lord-berend-de-valencia": {
-   "name": "Knight Lord Berend de Valencia",
-   "place": "region:valence",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "knight",
-   "role": "military",
    "aliases": [],
    "factions": [],
    "sessions": [],
@@ -5507,36 +4920,15 @@
    "pc": false,
    "statusNote": ""
   },
-  "hofmesteren": {
-   "name": "Hofmesteren",
-   "place": null,
-   "stance": "enemy",
+  "sargas-slatefist": {
+   "name": "Sargas Slatefist",
+   "place": "astley",
+   "stance": "unknown",
    "dead": false,
    "status": "",
-   "race": "fiend (vildsvin)",
-   "social": "unspecified",
-   "role": "servant",
-   "aliases": [
-    "Hofmesteren i Spirenes hus",
-    "Det fede svin"
-   ],
-   "factions": [],
-   "sessions": [
-    48,
-    49
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "karl": {
-   "name": "karl",
-   "place": "region:nordheim",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "commoner",
+   "race": "",
+   "social": "",
+   "role": "Kommandør",
    "aliases": [],
    "factions": [],
    "sessions": [
@@ -5545,30 +4937,172 @@
    "pc": false,
    "statusNote": ""
   },
-  "niam-nidvig": {
-   "name": "Niam Nidvig",
-   "place": "colville",
+  "dvalin-hammerhand": {
+   "name": "Dvalin hammerhånd",
+   "place": "mistville",
    "stance": "unknown",
    "dead": false,
    "status": "",
-   "race": "human",
-   "social": "commoner",
-   "role": "informant",
-   "aliases": [
-    "Nidvig"
-   ],
-   "factions": [
-    "nidvig-familien"
-   ],
+   "race": "",
+   "social": "",
+   "role": "Skovridder",
+   "aliases": [],
+   "factions": [],
    "sessions": [
-    47,
-    48
+    5
    ],
    "pc": false,
    "statusNote": ""
   },
-  "marie-louise-duvall-af-miragehill": {
-   "name": "Marie Louise Duvall af Miragehill",
+  "celia-hammerhand": {
+   "name": "Celia Hammerhånd",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Syerske",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "archibald-oddball": {
+   "name": "Archibald Oddball",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Merchant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    5
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "selenna": {
+   "name": "Selenna",
+   "place": "whisperwind",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "commoner",
+   "role": "military",
+   "aliases": [
+    "Selenna"
+   ],
+   "factions": [],
+   "sessions": [
+    43
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "baron-zhaarko-af-eresby": {
+   "name": "Baron Zhaarko af Eresby",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Noble, Baron",
+   "aliases": [],
+   "factions": [
+    "court-of-baron-zhaarko"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "yasmina-antuu": {
+   "name": "Yasmina AnTuu",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Merchant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    3
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "sir-zamal-helheim": {
+   "name": "Sir Zamal Helheim",
+   "place": null,
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "knight-lord-berend-de-valencia": {
+   "name": "Knight Lord Berend de Valencia",
+   "place": "region:valence",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "knight",
+   "role": "military",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "cret-maart": {
+   "name": "Cret Maart",
+   "place": "kegville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "quartermaster-of-the-hold": {
+   "name": "Quartermaster of the Hold",
+   "place": "anaksa",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Quartermaster",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "mecina": {
+   "name": "Mecina",
    "place": null,
    "stance": "unknown",
    "dead": false,
@@ -5577,50 +5111,8 @@
    "social": "",
    "role": "",
    "aliases": [],
-   "factions": [
-    "court-of-baron-zhaarko"
-   ],
-   "sessions": [
-    1,
-    2
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "baron-brey-of-blackforge": {
-   "name": "Baron Brey of Blackforge",
-   "place": "blackforge",
-   "stance": "neutral",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "baron",
-   "role": "nobility",
-   "aliases": [
-    "Baron Bray of blackforge"
-   ],
    "factions": [],
    "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "archibald-oddsmoke": {
-   "name": "Archibald Oddsmoke",
-   "place": "mistville",
-   "stance": "ally",
-   "dead": false,
-   "status": "",
-   "race": "gnome",
-   "social": "merchant",
-   "role": "merchant",
-   "aliases": [
-    "Archibald Oddball",
-    "Oddball"
-   ],
-   "factions": [],
-   "sessions": [
-    5
-   ],
    "pc": false,
    "statusNote": ""
   },
@@ -5645,137 +5137,143 @@
    "pc": false,
    "statusNote": ""
   },
-  "saren-valensia": {
-   "name": "Saren Valensia",
+  "jarell-flick": {
+   "name": "Jarell Flick",
    "place": "astley",
    "stance": "ally",
    "dead": false,
    "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "scholar",
+   "aliases": [
+    "Jarrell Flick",
+    "Jarrell",
+    "Jarrel",
+    "Hr. Flick",
+    "Hr.Flick"
+   ],
+   "factions": [
+    "astley-historian-society"
+   ],
+   "sessions": [
+    38,
+    41
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "ukkadin-magmahand": {
+   "name": "Ukkadin Magmahånd",
+   "place": "slatestone",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "dwarf",
+   "social": "lord",
+   "role": "religious, nobility",
+   "aliases": [],
+   "factions": [
+    "stenvogterne",
+    "bjergenes-born"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lord-of-the-keep": {
+   "name": "Lord of the Keep",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
    "race": "",
-   "social": "knight",
+   "social": "lord",
    "role": "military",
    "aliases": [],
    "factions": [
     "the-queensguard"
    ],
-   "sessions": [
-    46
-   ],
+   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "graz-zt": {
-   "name": "Graz'zt",
-   "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "demon",
-   "social": "royalty",
-   "role": "antagonist",
-   "aliases": [
-    "Grazzt",
-    "Gra'zzt",
-    "Ærkedæmonen Gra'zzt"
-   ],
-   "factions": [],
-   "sessions": [
-    19,
-    48
-   ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "fafnir": {
-   "name": "Fafnir",
+  "orlock-helmsveil": {
+   "name": "Orlock Helmsveil",
    "place": "astley",
    "stance": "ally",
    "dead": false,
    "status": "",
-   "race": "dwarf",
-   "social": "commoner",
-   "role": "resistance, military",
+   "race": "human",
+   "social": "servant",
+   "role": "servant",
    "aliases": [],
    "factions": [
-    "fafnirs-gruppe"
+    "adelhuset-vitano"
    ],
    "sessions": [
-    7,
-    8,
-    12,
-    17,
-    20,
-    44,
-    46
+    38
    ],
    "pc": false,
    "statusNote": ""
   },
-  "ulricha-leitner": {
-   "name": "Ulricha Leitner",
+  "sigurd-volteman-jernnaeven": {
+   "name": "Sigurd Volteman - Jernnæven",
    "place": null,
-   "stance": "enemy",
-   "dead": false,
-   "status": "",
-   "race": "human",
-   "social": "lord",
-   "role": "nobility, antagonist",
-   "aliases": [
-    "Ulrika Leitner"
-   ],
-   "factions": [
-    "house-leitner"
-   ],
-   "sessions": [],
-   "pc": false,
-   "statusNote": ""
-  },
-  "egil-nordlys": {
-   "name": "Egil Nordlys",
-   "place": "mistville",
    "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "",
-   "role": "Militia",
+   "role": "Kaptajn",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    20
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "borthos-hagenhof": {
+   "name": "Borthos Hagenhof",
+   "place": "astley",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Finsmed",
    "aliases": [],
    "factions": [],
    "sessions": [],
    "pc": false,
    "statusNote": ""
   },
-  "azul": {
-   "name": "Azul",
-   "place": null,
+  "edmund-af-vitano": {
+   "name": "Edmund af Vitano",
+   "place": "astley",
    "stance": "ally",
    "dead": false,
    "status": "",
    "race": "human",
-   "social": "commoner",
-   "role": "military",
-   "aliases": [],
+   "social": "lord",
+   "role": "religious, nobility",
+   "aliases": [
+    "Lord Vitano",
+    "Edmund Vitano",
+    "Sir Edmund af Vitano"
+   ],
    "factions": [
-    "zazmir-stamme"
+    "adelhuset-vitano",
+    "bahamuts-tilhaengere"
    ],
    "sessions": [
-    3
+    12,
+    17,
+    20,
+    38,
+    46
    ],
-   "pc": false,
-   "statusNote": ""
-  },
-  "hjalmer-dynn": {
-   "name": "Hjalmer Dynn",
-   "place": "mistville",
-   "stance": "unknown",
-   "dead": false,
-   "status": "",
-   "race": "",
-   "social": "",
-   "role": "Militia",
-   "aliases": [],
-   "factions": [],
-   "sessions": [],
    "pc": false,
    "statusNote": ""
   },
@@ -5798,59 +5296,561 @@
    "pc": false,
    "statusNote": ""
   },
-  "selenna": {
-   "name": "Selenna",
-   "place": "whisperwind",
+  "lord-fern": {
+   "name": "Lord Fern",
+   "place": "visdommens-kammer",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "lord",
+   "role": "druid, scholar",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    41,
+    44,
+    46,
+    47,
+    48
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "tortin-mikkelborg": {
+   "name": "Tortin Mikkelborg",
+   "place": "astley",
    "stance": "ally",
+   "dead": true,
+   "status": "dead",
+   "race": "",
+   "social": "knight",
+   "role": "military",
+   "aliases": [
+    "Tortrin"
+   ],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [
+    46,
+    47
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "mastersergeant-of-arms": {
+   "name": "Mastersergeant of arms",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "officer",
+   "role": "military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "blackwing": {
+   "name": "blackwing",
+   "place": "port-drakkan",
+   "stance": "unknown",
    "dead": false,
    "status": "",
    "race": "",
    "social": "commoner",
-   "role": "military",
-   "aliases": [
-    "Selenna"
-   ],
+   "role": "commoner",
+   "aliases": [],
    "factions": [],
    "sessions": [
-    43
+    40
    ],
    "pc": false,
    "statusNote": ""
   },
-  "goshitura-rockshelf": {
-   "name": "goshitura rockshelf",
-   "place": "vinterspiret",
+  "lord-adelston-magdova": {
+   "name": "Lord Adelston Magdova",
+   "place": "stirling",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "noble",
+   "role": "noble, lord",
+   "aliases": [
+    "Lord Magdova",
+    "Adelston Magdova"
+   ],
+   "factions": [
+    "house-magdova",
+    "astley-avengers"
+   ],
+   "sessions": [
+    38
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "overhovdingen-hrothgar": {
+   "name": "Overhøvdingen Hrothgar",
+   "place": null,
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "military, nobility",
+   "aliases": [],
+   "factions": [
+    "warpaw-stammen",
+    "slette-folket"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "den-sorte-fyrste": {
+   "name": "Den sorte fyrste",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "unspecified (tidligere dødelig)",
+   "social": "baron",
+   "role": "antagonist, merchant",
+   "aliases": [
+    "Sjælebesidderen",
+    "Den sorte handler",
+    "Den mægtige",
+    "Graz'zts højre blad",
+    "Herren i huset"
+   ],
+   "factions": [
+    "opal-kulten"
+   ],
+   "sessions": [
+    47,
+    48,
+    49
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "karl": {
+   "name": "karl",
+   "place": "region:nordheim",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "commoner",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    20
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "clara-lassen": {
+   "name": "Clara Lassen",
+   "place": "colville",
    "stance": "unknown",
-   "dead": true,
-   "status": "dead",
-   "race": "",
-   "social": "unknown",
-   "role": "military",
-   "aliases": [
-    "goshitura rockshelf"
-   ],
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "commoner",
+   "role": "apprentice",
+   "aliases": [],
    "factions": [],
    "sessions": [
-    42
+    48
    ],
    "pc": false,
    "statusNote": ""
   },
-  "orlock-helmsveil": {
-   "name": "Orlock Helmsveil",
+  "lord-chandler-virmingham": {
+   "name": "Lord Chandler Virmingham",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility, military",
+   "aliases": [],
+   "factions": [
+    "the-queensguard",
+    "solvhanden"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "mishakal": {
+   "name": "Mishakal",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Gudinde",
+   "aliases": [
+    "Mishakals"
+   ],
+   "factions": [],
+   "sessions": [
+    39,
+    48
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "krugge-s-bagermester": {
+   "name": "Krugge's bagermester",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "merchant",
+   "role": "merchant",
+   "aliases": [
+    "Bager",
+    "Bageren"
+   ],
+   "factions": [],
+   "sessions": [
+    17,
+    18
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "den-store-stemme": {
+   "name": "den store stemme",
+   "place": "dark-gem",
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "kobold",
+   "social": "lord",
+   "role": "antagonist, shaman",
+   "aliases": [],
+   "factions": [
+    "dark-gem-klanen"
+   ],
+   "sessions": [
+    1,
+    7,
+    8
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "kasimer-leitner": {
+   "name": "Kasimer Leitner",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility",
+   "aliases": [],
+   "factions": [
+    "house-leitner",
+    "house-magdova"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "icefang": {
+   "name": "Icefang",
+   "place": "region:nordheim",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "item",
+   "role": "",
+   "aliases": [],
+   "factions": [
+    "frost-giant-clan"
+   ],
+   "sessions": [
+    32
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "beril-hojmolle": {
+   "name": "Beril Højmølle",
    "place": "astley",
    "stance": "ally",
    "dead": false,
    "status": "",
    "race": "human",
-   "social": "servant",
-   "role": "servant",
+   "social": "priest",
+   "role": "religious, resistance",
    "aliases": [],
    "factions": [
-    "adelhuset-vitano"
+    "fafnirs-gruppe"
+   ],
+   "sessions": [
+    7
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "landon-forrester": {
+   "name": "Landon Forrester",
+   "place": "astley",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Merchant",
+   "aliases": [],
+   "factions": [
+    "solvhanden"
+   ],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "vagtkaptajn-samuel": {
+   "name": "Vagtkaptajn Samuel",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "officer",
+   "role": "military",
+   "aliases": [
+    "Vagtkaptajn Samuels",
+    "Samuel",
+    "Samuels"
+   ],
+   "factions": [
+    "astley-byvagt"
+   ],
+   "sessions": [
+    17,
+    41
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "baron-brey-of-blackforge": {
+   "name": "Baron Brey of Blackforge",
+   "place": "blackforge",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "baron",
+   "role": "nobility",
+   "aliases": [
+    "Baron Bray of blackforge"
+   ],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "danica-dawnspire": {
+   "name": "Danica Dawnspire",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "priest",
+   "role": "religious",
+   "aliases": [],
+   "factions": [
+    "dawnspire-family"
+   ],
+   "sessions": [
+    20
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "dolph-leitner": {
+   "name": "Dolph Leitner",
+   "place": "astley",
+   "stance": "enemy",
+   "dead": true,
+   "status": "dead",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility, antagonist",
+   "aliases": [],
+   "factions": [
+    "house-leitner"
    ],
    "sessions": [
     38
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "amit-antuu": {
+   "name": "Amit AnTuu",
+   "place": null,
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Nomade, Chieftain",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    3
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "verner-mistvale": {
+   "name": "Verner Mistvale",
+   "place": "mistville",
+   "stance": "unknown",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "",
+   "role": "Borgmester, Merchant",
+   "aliases": [],
+   "factions": [],
+   "sessions": [],
+   "pc": false,
+   "statusNote": ""
+  },
+  "valo": {
+   "name": "Valo",
+   "place": "astley",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "criminal",
+   "role": "commoner",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    21
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "lallana-botreaux": {
+   "name": "Lallana Botreaux",
+   "place": "region:botreaux",
+   "stance": "neutral",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "lord",
+   "role": "nobility",
+   "aliases": [
+    "Lallana"
+   ],
+   "factions": [
+    "familien-botreaux"
+   ],
+   "sessions": [
+    20
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "daine-waymar": {
+   "name": "Daine waymar",
+   "place": "astley",
+   "stance": "ally",
+   "dead": true,
+   "status": "dead",
+   "race": "human",
+   "social": "priest",
+   "role": "religious, spy",
+   "aliases": [],
+   "factions": [
+    "pillar-of-truth"
+   ],
+   "sessions": [
+    21
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "aegrin": {
+   "name": "Ægrin",
+   "place": "gamle-tempel",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "unspecified",
+   "role": "scholar, mentor",
+   "aliases": [
+    "Nibars læremester"
+   ],
+   "factions": [
+    "azur-ordenen"
+   ],
+   "sessions": [
+    47,
+    48
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "bane": {
+   "name": "Bane",
+   "place": null,
+   "stance": "enemy",
+   "dead": false,
+   "status": "",
+   "race": "",
+   "social": "royalty",
+   "role": "religious",
+   "aliases": [],
+   "factions": [],
+   "sessions": [
+    28
+   ],
+   "pc": false,
+   "statusNote": ""
+  },
+  "vagtkaptajn-ved-nord-distriktet-i-astley": {
+   "name": "Vagtkaptajn ved Nord distriktet i Astley",
+   "place": "astley",
+   "stance": "ally",
+   "dead": false,
+   "status": "",
+   "race": "human",
+   "social": "officer",
+   "role": "military, religious",
+   "aliases": [],
+   "factions": [
+    "astley-byvagt",
+    "bahamuts-tilhaengere"
+   ],
+   "sessions": [
+    12
    ],
    "pc": false,
    "statusNote": ""
@@ -5899,659 +5899,6 @@
   }
  },
  "factions": {
-  "botreaux-court": {
-   "name": "Botreaux court",
-   "seat": "region:botreaux",
-   "stance": "neutral",
-   "type": "court",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "slette-folket": {
-   "name": "Slette folket",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [
-    "overhovdingen-hrothgar"
-   ],
-   "sessions": [],
-   "members": [
-    "overhovdingen-hrothgar"
-   ]
-  },
-  "familien-botreaux": {
-   "name": "familien Botreaux",
-   "seat": null,
-   "stance": "neutral",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [],
-   "members": [
-    "hertug-robert-de-ros",
-    "lallana-botreaux"
-   ]
-  },
-  "solvhanden": {
-   "name": "Sølvhånden",
-   "seat": null,
-   "stance": "neutral",
-   "type": "merchant-guild",
-   "status": "active",
-   "leader": [
-    "lord-chandler-virmingham"
-   ],
-   "sessions": [
-    20
-   ],
-   "members": [
-    "landon-forrester",
-    "lord-chandler-virmingham"
-   ]
-  },
-  "familien-narsi": {
-   "name": "Familien Narsi",
-   "seat": "solstice",
-   "stance": "neutral",
-   "type": "family",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    1
-   ],
-   "members": []
-  },
-  "horden": {
-   "name": "Horden",
-   "seat": null,
-   "stance": "enemy",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    44,
-    45,
-    49
-   ],
-   "members": []
-  },
-  "merchant-konglomeratet": {
-   "name": "Merchant Konglomeratet",
-   "seat": "wolfenburg",
-   "stance": "enemy",
-   "type": "merchant-guild",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "sangstrup-familien": {
-   "name": "Sangstrup familien",
-   "seat": "astley",
-   "stance": "unknown",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [
-    13,
-    17
-   ],
-   "members": []
-  },
-  "adelhuset-vitano": {
-   "name": "Adelhuset Vitano",
-   "seat": "astley",
-   "stance": "ally",
-   "type": "noble-house",
-   "status": "active",
-   "leader": [
-    "edmund-af-vitano"
-   ],
-   "sessions": [],
-   "members": [
-    "edmund-af-vitano",
-    "pierre",
-    "orlock-helmsveil"
-   ]
-  },
-  "jullan-trade-delegation": {
-   "name": "Jullan trade delegation",
-   "seat": "kolitan",
-   "stance": "neutral",
-   "type": "political-body",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    20
-   ],
-   "members": []
-  },
-  "nidvig-familien": {
-   "name": "Nidvig familien",
-   "seat": "colville",
-   "stance": "ally",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [
-    48
-   ],
-   "members": [
-    "niam-nidvig"
-   ]
-  },
-  "hands-of-the-queen": {
-   "name": "Hands of the Queen",
-   "seat": null,
-   "stance": "ally",
-   "type": "knightly-order",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "knoglestammen": {
-   "name": "Knoglestammen",
-   "seat": "region:nordheim",
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    26,
-    27,
-    28,
-    43
-   ],
-   "members": [
-    "urza"
-   ]
-  },
-  "de-vilde-elvere": {
-   "name": "De vilde elvere",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "brakeshield-familien": {
-   "name": "Brakeshield familien",
-   "seat": null,
-   "stance": "neutral",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "knights-of-the-realm": {
-   "name": "Knights of the Realm",
-   "seat": null,
-   "stance": "unknown",
-   "type": "knightly-order",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "tempus-tilhaengere": {
-   "name": "Tempus tilhængere",
-   "seat": "astley",
-   "stance": "neutral",
-   "type": "religious-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    23
-   ],
-   "members": [
-    "zarafine"
-   ]
-  },
-  "merchant-konglomeratet-1": {
-   "name": "Merchant Konglomeratet 1",
-   "seat": null,
-   "stance": "unknown",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [],
-   "members": [
-    "baron-zhaarko"
-   ]
-  },
-  "the-silver-drake-guild": {
-   "name": "The Silver Drake guild",
-   "seat": "region:valence",
-   "stance": "neutral",
-   "type": "merchant-guild",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "the-iron-tithe": {
-   "name": "The Iron Tithe",
-   "seat": null,
-   "stance": "neutral",
-   "type": "military-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "the-sentinel": {
-   "name": "The Sentinel",
-   "seat": "region:botreaux",
-   "stance": "unknown",
-   "type": "arcane-order",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": [
-    "duvall"
-   ]
-  },
-  "dvaergene": {
-   "name": "Dværgene",
-   "seat": null,
-   "stance": "neutral",
-   "type": "clan",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "astley-avengers": {
-   "name": "Astley Avengers",
-   "seat": "astley",
-   "stance": "ally",
-   "type": "knightly-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    22,
-    27,
-    38,
-    42,
-    43,
-    44
-   ],
-   "members": [
-    "nibar-brassbit",
-    "corwin",
-    "logan",
-    "viktor-baigorri",
-    "clarabel-lancaster",
-    "bjorn-of-nordheim",
-    "isilme",
-    "winston-wildwood",
-    "lord-adelston-magdova",
-    "assana-lemieux"
-   ]
-  },
-  "gnollerne": {
-   "name": "Gnollerne",
-   "seat": null,
-   "stance": "enemy",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "nordlandets-stammer": {
-   "name": "Nordlandets stammer",
-   "seat": "region:nordheim",
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "court-of-baronesse-avalande": {
-   "name": "Court of Baronesse Avalande",
-   "seat": "region:welles",
-   "stance": "neutral",
-   "type": "court",
-   "status": "active",
-   "leader": [
-    "baronesse-avalande"
-   ],
-   "sessions": [],
-   "members": []
-  },
-  "fafnirs-gruppe": {
-   "name": "Fafnirs gruppe",
-   "seat": "astley",
-   "stance": "ally",
-   "type": "resistance",
-   "status": "active",
-   "leader": [
-    "fafnir"
-   ],
-   "sessions": [
-    7,
-    8,
-    20,
-    44
-   ],
-   "members": [
-    "beril-hojmolle",
-    "samy",
-    "fafnir"
-   ]
-  },
-  "gobliner": {
-   "name": "Gobliner",
-   "seat": null,
-   "stance": "enemy",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    7,
-    10,
-    32,
-    34
-   ],
-   "members": []
-  },
-  "dragefolket": {
-   "name": "dragefolket",
-   "seat": null,
-   "stance": "unknown",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "astley-byvagt": {
-   "name": "Astley Byvagt",
-   "seat": "astley",
-   "stance": "ally",
-   "type": "military-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    10
-   ],
-   "members": [
-    "vagtkaptajn-samuel",
-    "vagtkaptajn-ved-nord-distriktet-i-astley"
-   ]
-  },
-  "azur-ordenen": {
-   "name": "Azur ordenen",
-   "seat": null,
-   "stance": "ally",
-   "type": "arcane-order",
-   "status": "weakened",
-   "leader": [],
-   "sessions": [
-    8,
-    41,
-    43,
-    45,
-    46,
-    47
-   ],
-   "members": [
-    "viktor-baigorri",
-    "baronesse-avalande",
-    "merelda",
-    "aegrin"
-   ]
-  },
-  "den-sorte-hand": {
-   "name": "Den Sorte hånd",
-   "seat": null,
-   "stance": "enemy",
-   "type": "criminal-organisation",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "flodhvisker-stammen": {
-   "name": "flodhvisker stammen",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    26
-   ],
-   "members": []
-  },
-  "drageaederne": {
-   "name": "drageæderne",
-   "seat": null,
-   "stance": "enemy",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "jernkniven": {
-   "name": "Jernkniven",
-   "seat": "astley",
-   "stance": "neutral",
-   "type": "thieves-guild",
-   "status": "defunct",
-   "leader": [],
-   "sessions": [
-    7
-   ],
-   "members": []
-  },
-  "skyggefolket": {
-   "name": "skyggefolket",
-   "seat": null,
-   "stance": "unknown",
-   "type": "tribe",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    28,
-    32,
-    37
-   ],
-   "members": []
-  },
-  "mielikki-tilhaengere": {
-   "name": "Mielikki tilhængere",
-   "seat": "soltraeet",
-   "stance": "ally",
-   "type": "religious-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    9,
-    12,
-    41
-   ],
-   "members": [
-    "seiran"
-   ]
-  },
-  "house-leitner": {
-   "name": "House Leitner",
-   "seat": "region:eresby",
-   "stance": "enemy",
-   "type": "noble-house",
-   "status": "weakened",
-   "leader": [],
-   "sessions": [
-    38
-   ],
-   "members": [
-    "kasimer-leitner",
-    "dolph-leitner",
-    "erik-leitner",
-    "ulricha-leitner"
-   ]
-  },
-  "kongeradet": {
-   "name": "kongerådet",
-   "seat": null,
-   "stance": "neutral",
-   "type": "political-body",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "adelhuset-urazzan": {
-   "name": "Adelhuset Urazzan",
-   "seat": "astley",
-   "stance": "neutral",
-   "type": "noble-house",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "dawnspire-family": {
-   "name": "Dawnspire Family",
-   "seat": "astley",
-   "stance": "unknown",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [
-    20,
-    38
-   ],
-   "members": [
-    "danica-dawnspire"
-   ]
-  },
-  "emerald-enclave": {
-   "name": "Emerald enclave",
-   "seat": null,
-   "stance": "neutral",
-   "type": "druid-circle",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "house-magdova": {
-   "name": "House Magdova",
-   "seat": "stirling",
-   "stance": "ally",
-   "type": "noble-house",
-   "status": "active",
-   "leader": [
-    "lord-adelston-magdova"
-   ],
-   "sessions": [
-    38
-   ],
-   "members": [
-    "lord-adelston-magdova",
-    "kasimer-leitner"
-   ]
-  },
-  "pillar-of-truth": {
-   "name": "Pillar of Truth",
-   "seat": "astley",
-   "stance": "unknown",
-   "type": "religious-order",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    21
-   ],
-   "members": [
-    "daine-waymar"
-   ]
-  },
-  "hvidhvalen": {
-   "name": "Hvidhvalen",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "the-queensguard": {
-   "name": "The Queensguard",
-   "seat": "anaksa",
-   "stance": "ally",
-   "type": "knightly-order",
-   "status": "weakened",
-   "leader": [],
-   "sessions": [
-    12,
-    20
-   ],
-   "members": [
-    "winston-wildwood",
-    "lord-barriston-samuel",
-    "lord-commander-of-the-queensguard",
-    "mastersergeant-of-arms",
-    "lord-chaptermaster-cerilian-archhold",
-    "lord-lady-of-the-coin",
-    "lord-of-the-keep",
-    "queen-neferata",
-    "sectionmaster",
-    "knight-commander-of-the-house-guard",
-    "dronningen-af-anaksa",
-    "lord-magnus-flamehand",
-    "lord-chandler-virmingham",
-    "quartermaster-of-the-hold",
-    "lord-lady-of-the-keep",
-    "tortin-mikkelborg",
-    "saren-valensia"
-   ]
-  },
-  "knights-of-the-river": {
-   "name": "Knights of the River",
-   "seat": null,
-   "stance": "unknown",
-   "type": "knightly-order",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "aethor-fladen": {
-   "name": "Aethor Flåden",
-   "seat": "region:nordheim",
-   "stance": "neutral",
-   "type": "fleet",
-   "status": "defunct",
-   "leader": [],
-   "sessions": [
-    42
-   ],
-   "members": []
-  },
-  "adelhuset-astleysson": {
-   "name": "Adelhuset Astleysson",
-   "seat": "astley",
-   "stance": "neutral",
-   "type": "noble-house",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
   "opal-kulten": {
    "name": "Opal kulten",
    "seat": null,
@@ -6571,76 +5918,38 @@
     "den-sorte-fyrste"
    ]
   },
-  "warpaw-stammen": {
-   "name": "Warpaw stammen",
+  "kongeradet": {
+   "name": "kongerådet",
    "seat": null,
    "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": [
-    "overhovdingen-hrothgar"
-   ]
-  },
-  "gron-huderne": {
-   "name": "grøn huderne",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
+   "type": "political-body",
    "status": "unknown",
    "leader": [],
    "sessions": [],
    "members": []
   },
-  "queensguard-ambassadorer": {
-   "name": "Queensguard Ambassadører",
-   "seat": null,
+  "highguard-chapterhouse": {
+   "name": "Highguard Chapterhouse",
+   "seat": "anaksa",
    "stance": "ally",
    "type": "knightly-order",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "astley-historian-society": {
-   "name": "Astley historian society",
-   "seat": "astley",
-   "stance": "ally",
-   "type": "political-body",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    38
-   ],
-   "members": [
-    "jarell-flick"
-   ]
-  },
-  "de-aeldste-af-bjergenes-born": {
-   "name": "de Ældste af Bjergenes Børn",
-   "seat": null,
-   "stance": "neutral",
-   "type": "clan",
    "status": "unknown",
    "leader": [],
    "sessions": [],
    "members": []
   },
-  "skjoldungerne": {
-   "name": "Skjoldungerne",
+  "pillar-of-truth": {
+   "name": "Pillar of Truth",
    "seat": "astley",
-   "stance": "ally",
-   "type": "mercenary-company",
-   "status": "active",
+   "stance": "unknown",
+   "type": "religious-order",
+   "status": "unknown",
    "leader": [],
    "sessions": [
-    38,
-    45
+    21
    ],
    "members": [
-    "hans-baudler",
-    "merita-verplex"
+    "daine-waymar"
    ]
   },
   "zazmir-stamme": {
@@ -6657,16 +5966,196 @@
     "azul"
    ]
   },
-  "bla-nomader": {
-   "name": "blå nomader",
-   "seat": null,
+  "house-de-evers": {
+   "name": "House De'Evers",
+   "seat": "mistville",
    "stance": "neutral",
+   "type": "noble-house",
+   "status": "active",
+   "leader": [
+    "lady-de-evers"
+   ],
+   "sessions": [
+    5
+   ],
+   "members": [
+    "vallis",
+    "lady-de-evers"
+   ]
+  },
+  "gobliner": {
+   "name": "Gobliner",
+   "seat": null,
+   "stance": "enemy",
    "type": "tribe",
    "status": "unknown",
    "leader": [],
    "sessions": [
-    3
+    7,
+    10,
+    32,
+    34
    ],
+   "members": []
+  },
+  "astley-avengers": {
+   "name": "Astley Avengers",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "knightly-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    22,
+    27,
+    38,
+    42,
+    43,
+    44
+   ],
+   "members": [
+    "clarabel-lancaster",
+    "isilme",
+    "winston-wildwood",
+    "corwin",
+    "logan",
+    "nibar-brassbit",
+    "viktor-baigorri",
+    "bjorn-of-nordheim",
+    "assana-lemieux",
+    "lord-adelston-magdova"
+   ]
+  },
+  "warpaw-stammen": {
+   "name": "Warpaw stammen",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": [
+    "overhovdingen-hrothgar"
+   ]
+  },
+  "brakeshield-familien": {
+   "name": "Brakeshield familien",
+   "seat": null,
+   "stance": "neutral",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "rod-tand-stammen": {
+   "name": "Rød tand stammen",
+   "seat": null,
+   "stance": "enemy",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    1
+   ],
+   "members": []
+  },
+  "aethor-fladen": {
+   "name": "Aethor Flåden",
+   "seat": "region:nordheim",
+   "stance": "neutral",
+   "type": "fleet",
+   "status": "defunct",
+   "leader": [],
+   "sessions": [
+    42
+   ],
+   "members": []
+  },
+  "queensguard-ambassadorer": {
+   "name": "Queensguard Ambassadører",
+   "seat": null,
+   "stance": "ally",
+   "type": "knightly-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "jullan-trade-delegation": {
+   "name": "Jullan trade delegation",
+   "seat": "kolitan",
+   "stance": "neutral",
+   "type": "political-body",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    20
+   ],
+   "members": []
+  },
+  "dragefolket": {
+   "name": "dragefolket",
+   "seat": null,
+   "stance": "unknown",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "fafnirs-gruppe": {
+   "name": "Fafnirs gruppe",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "resistance",
+   "status": "active",
+   "leader": [
+    "fafnir"
+   ],
+   "sessions": [
+    7,
+    8,
+    20,
+    44
+   ],
+   "members": [
+    "fafnir",
+    "samy",
+    "beril-hojmolle"
+   ]
+  },
+  "sangstrup-familien": {
+   "name": "Sangstrup familien",
+   "seat": "astley",
+   "stance": "unknown",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [
+    13,
+    17
+   ],
+   "members": []
+  },
+  "hands-of-the-queen": {
+   "name": "Hands of the Queen",
+   "seat": null,
+   "stance": "ally",
+   "type": "knightly-order",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "heste-folket": {
+   "name": "Heste folket",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
    "members": []
   },
   "bjergenes-born": {
@@ -6681,37 +6170,46 @@
     "ukkadin-magmahand"
    ]
   },
-  "skyggekompagniet": {
-   "name": "Skyggekompagniet",
-   "seat": null,
-   "stance": "enemy",
-   "type": "",
-   "status": "",
-   "leader": [],
-   "sessions": [
-    47
-   ],
-   "members": []
-  },
-  "ridderne-af-blodrosen": {
-   "name": "Ridderne af Blodrosen",
-   "seat": null,
-   "stance": "enemy",
-   "type": "knightly-order",
+  "adelhuset-vitano": {
+   "name": "Adelhuset Vitano",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "noble-house",
    "status": "active",
    "leader": [
-    "sargas-slatefist"
+    "edmund-af-vitano"
+   ],
+   "sessions": [],
+   "members": [
+    "orlock-helmsveil",
+    "edmund-af-vitano",
+    "pierre"
+   ]
+  },
+  "botreaux-court": {
+   "name": "Botreaux court",
+   "seat": "region:botreaux",
+   "stance": "neutral",
+   "type": "court",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "stenvogterne": {
+   "name": "Stenvogterne",
+   "seat": null,
+   "stance": "neutral",
+   "type": "religious-order",
+   "status": "weakened",
+   "leader": [
+    "ukkadin-magmahand"
    ],
    "sessions": [
-    5,
-    7,
-    8,
-    9,
-    20
+    25
    ],
    "members": [
-    "venor",
-    "erika-songfelt"
+    "ukkadin-magmahand"
    ]
   },
   "waning-moon-merchant-house": {
@@ -6734,69 +6232,15 @@
     "assana-lemieux"
    ]
   },
-  "dark-gem-klanen": {
-   "name": "Dark Gem klanen",
-   "seat": null,
-   "stance": "enemy",
-   "type": "clan",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    1,
-    8
-   ],
-   "members": [
-    "kobold",
-    "den-store-stemme"
-   ]
-  },
-  "frost-giant-clan": {
-   "name": "Frost Giant Clan",
-   "seat": "region:nordheim",
+  "jernkniven": {
+   "name": "Jernkniven",
+   "seat": "astley",
    "stance": "neutral",
-   "type": "clan",
-   "status": "active",
+   "type": "thieves-guild",
+   "status": "defunct",
    "leader": [],
    "sessions": [
-    32,
-    34
-   ],
-   "members": [
-    "icefang",
-    "hjarnak-icebone"
-   ]
-  },
-  "rod-tand-stammen": {
-   "name": "Rød tand stammen",
-   "seat": null,
-   "stance": "enemy",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [
-    1
-   ],
-   "members": []
-  },
-  "heste-folket": {
-   "name": "Heste folket",
-   "seat": null,
-   "stance": "neutral",
-   "type": "tribe",
-   "status": "active",
-   "leader": [],
-   "sessions": [],
-   "members": []
-  },
-  "frostheim-klanen": {
-   "name": "Frostheim Klanen",
-   "seat": "region:nordheim",
-   "stance": "neutral",
-   "type": "clan",
-   "status": "unknown",
-   "leader": [],
-   "sessions": [
-    20
+    7
    ],
    "members": []
   },
@@ -6816,33 +6260,147 @@
     "vagtkaptajn-ved-nord-distriktet-i-astley"
    ]
   },
-  "stenvogterne": {
-   "name": "Stenvogterne",
-   "seat": null,
-   "stance": "neutral",
-   "type": "religious-order",
-   "status": "weakened",
-   "leader": [
-    "ukkadin-magmahand"
-   ],
+  "skjoldungerne": {
+   "name": "Skjoldungerne",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "mercenary-company",
+   "status": "active",
+   "leader": [],
    "sessions": [
-    25
+    38,
+    45
    ],
    "members": [
-    "ukkadin-magmahand"
+    "hans-baudler",
+    "merita-verplex"
    ]
   },
-  "draconkin": {
-   "name": "Draconkin",
+  "the-silver-drake-guild": {
+   "name": "The Silver Drake guild",
+   "seat": "region:valence",
+   "stance": "neutral",
+   "type": "merchant-guild",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "ridderne-af-blodrosen": {
+   "name": "Ridderne af Blodrosen",
    "seat": null,
-   "stance": "unknown",
-   "type": "tribe",
+   "stance": "enemy",
+   "type": "knightly-order",
+   "status": "active",
+   "leader": [
+    "sargas-slatefist"
+   ],
+   "sessions": [
+    5,
+    7,
+    8,
+    9,
+    20
+   ],
+   "members": [
+    "erika-songfelt",
+    "venor"
+   ]
+  },
+  "de-aeldste-af-bjergenes-born": {
+   "name": "de Ældste af Bjergenes Børn",
+   "seat": null,
+   "stance": "neutral",
+   "type": "clan",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "emerald-enclave": {
+   "name": "Emerald enclave",
+   "seat": null,
+   "stance": "neutral",
+   "type": "druid-circle",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "house-leitner": {
+   "name": "House Leitner",
+   "seat": "region:eresby",
+   "stance": "enemy",
+   "type": "noble-house",
+   "status": "weakened",
+   "leader": [],
+   "sessions": [
+    38
+   ],
+   "members": [
+    "erik-leitner",
+    "ulricha-leitner",
+    "kasimer-leitner",
+    "dolph-leitner"
+   ]
+  },
+  "tempus-tilhaengere": {
+   "name": "Tempus tilhængere",
+   "seat": "astley",
+   "stance": "neutral",
+   "type": "religious-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    23
+   ],
+   "members": [
+    "zarafine"
+   ]
+  },
+  "the-iron-tithe": {
+   "name": "The Iron Tithe",
+   "seat": null,
+   "stance": "neutral",
+   "type": "military-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "frostheim-klanen": {
+   "name": "Frostheim Klanen",
+   "seat": "region:nordheim",
+   "stance": "neutral",
+   "type": "clan",
    "status": "unknown",
    "leader": [],
    "sessions": [
-    43
+    20
    ],
    "members": []
+  },
+  "azur-ordenen": {
+   "name": "Azur ordenen",
+   "seat": null,
+   "stance": "ally",
+   "type": "arcane-order",
+   "status": "weakened",
+   "leader": [],
+   "sessions": [
+    8,
+    41,
+    43,
+    45,
+    46,
+    47
+   ],
+   "members": [
+    "viktor-baigorri",
+    "merelda",
+    "baronesse-avalande",
+    "aegrin"
+   ]
   },
   "baronessens-rad": {
    "name": "Baronessens råd",
@@ -6854,15 +6412,82 @@
    "sessions": [],
    "members": []
   },
-  "queens-guard-crest-jpg": {
-   "name": "Queens_guard_crest.jpg",
+  "de-vilde-elvere": {
+   "name": "De vilde elvere",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "adelhuset-astleysson": {
+   "name": "Adelhuset Astleysson",
+   "seat": "astley",
+   "stance": "neutral",
+   "type": "noble-house",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "den-sorte-hand": {
+   "name": "Den Sorte hånd",
+   "seat": null,
+   "stance": "enemy",
+   "type": "criminal-organisation",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "familien-botreaux": {
+   "name": "familien Botreaux",
+   "seat": null,
+   "stance": "neutral",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [],
+   "members": [
+    "hertug-robert-de-ros",
+    "lallana-botreaux"
+   ]
+  },
+  "bla-nomader": {
+   "name": "blå nomader",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    3
+   ],
+   "members": []
+  },
+  "adelhuset-urazzan": {
+   "name": "Adelhuset Urazzan",
+   "seat": "astley",
+   "stance": "neutral",
+   "type": "noble-house",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "merchant-konglomeratet-1": {
+   "name": "Merchant Konglomeratet 1",
    "seat": null,
    "stance": "unknown",
    "type": "",
    "status": "",
    "leader": [],
    "sessions": [],
-   "members": []
+   "members": [
+    "baron-zhaarko"
+   ]
   },
   "grimskulls": {
    "name": "Grimskulls",
@@ -6874,30 +6499,15 @@
    "sessions": [],
    "members": []
   },
-  "house-de-evers": {
-   "name": "House De'Evers",
-   "seat": "mistville",
+  "court-of-baronesse-avalande": {
+   "name": "Court of Baronesse Avalande",
+   "seat": "region:welles",
    "stance": "neutral",
-   "type": "noble-house",
+   "type": "court",
    "status": "active",
    "leader": [
-    "lady-de-evers"
+    "baronesse-avalande"
    ],
-   "sessions": [
-    5
-   ],
-   "members": [
-    "vallis",
-    "lady-de-evers"
-   ]
-  },
-  "highguard-chapterhouse": {
-   "name": "Highguard Chapterhouse",
-   "seat": "anaksa",
-   "stance": "ally",
-   "type": "knightly-order",
-   "status": "unknown",
-   "leader": [],
    "sessions": [],
    "members": []
   },
@@ -6913,21 +6523,218 @@
    ],
    "members": []
   },
-  "court-of-baron-zhaarko": {
-   "name": "Court of Baron Zhaarko",
-   "seat": "region:eresby",
+  "dark-gem-klanen": {
+   "name": "Dark Gem klanen",
+   "seat": null,
    "stance": "enemy",
-   "type": "court",
+   "type": "clan",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    1,
+    8
+   ],
+   "members": [
+    "kobold",
+    "den-store-stemme"
+   ]
+  },
+  "horden": {
+   "name": "Horden",
+   "seat": null,
+   "stance": "enemy",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    44,
+    45,
+    49
+   ],
+   "members": []
+  },
+  "frost-giant-clan": {
+   "name": "Frost Giant Clan",
+   "seat": "region:nordheim",
+   "stance": "neutral",
+   "type": "clan",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    32,
+    34
+   ],
+   "members": [
+    "hjarnak-icebone",
+    "icefang"
+   ]
+  },
+  "the-queensguard": {
+   "name": "The Queensguard",
+   "seat": "anaksa",
+   "stance": "ally",
+   "type": "knightly-order",
+   "status": "weakened",
+   "leader": [],
+   "sessions": [
+    12,
+    20
+   ],
+   "members": [
+    "winston-wildwood",
+    "lord-commander-of-the-queensguard",
+    "lord-lady-of-the-coin",
+    "lord-magnus-flamehand",
+    "lord-chaptermaster-cerilian-archhold",
+    "lord-barriston-samuel",
+    "saren-valensia",
+    "dronningen-af-anaksa",
+    "knight-commander-of-the-house-guard",
+    "queen-neferata",
+    "sectionmaster",
+    "lord-lady-of-the-keep",
+    "quartermaster-of-the-hold",
+    "lord-of-the-keep",
+    "tortin-mikkelborg",
+    "mastersergeant-of-arms",
+    "lord-chandler-virmingham"
+   ]
+  },
+  "merchant-konglomeratet": {
+   "name": "Merchant Konglomeratet",
+   "seat": "wolfenburg",
+   "stance": "enemy",
+   "type": "merchant-guild",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "the-sentinel": {
+   "name": "The Sentinel",
+   "seat": "region:botreaux",
+   "stance": "unknown",
+   "type": "arcane-order",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": [
+    "duvall"
+   ]
+  },
+  "nordlandets-stammer": {
+   "name": "Nordlandets stammer",
+   "seat": "region:nordheim",
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "familien-narsi": {
+   "name": "Familien Narsi",
+   "seat": "solstice",
+   "stance": "neutral",
+   "type": "family",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    1
+   ],
+   "members": []
+  },
+  "nidvig-familien": {
+   "name": "Nidvig familien",
+   "seat": "colville",
+   "stance": "ally",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [
+    48
+   ],
+   "members": [
+    "niam-nidvig"
+   ]
+  },
+  "astley-historian-society": {
+   "name": "Astley historian society",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "political-body",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    38
+   ],
+   "members": [
+    "jarell-flick"
+   ]
+  },
+  "drageaederne": {
+   "name": "drageæderne",
+   "seat": null,
+   "stance": "enemy",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "mielikki-tilhaengere": {
+   "name": "Mielikki tilhængere",
+   "seat": "soltraeet",
+   "stance": "ally",
+   "type": "religious-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    9,
+    12,
+    41
+   ],
+   "members": [
+    "seiran"
+   ]
+  },
+  "dawnspire-family": {
+   "name": "Dawnspire Family",
+   "seat": "astley",
+   "stance": "unknown",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [
+    20,
+    38
+   ],
+   "members": [
+    "danica-dawnspire"
+   ]
+  },
+  "gnollerne": {
+   "name": "Gnollerne",
+   "seat": null,
+   "stance": "enemy",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "slette-folket": {
+   "name": "Slette folket",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
    "status": "active",
    "leader": [
-    "baron-zhaarko-af-eresby"
+    "overhovdingen-hrothgar"
    ],
    "sessions": [],
    "members": [
-    "baron-zhaarko-af-eresby",
-    "baron-zhaarko",
-    "arakas-zhaarko",
-    "marie-louise-duvall-af-miragehill"
+    "overhovdingen-hrothgar"
    ]
   },
   "druid-circles": {
@@ -6943,6 +6750,199 @@
    "members": [
     "eldrak"
    ]
+  },
+  "queens-guard-crest-jpg": {
+   "name": "Queens_guard_crest.jpg",
+   "seat": null,
+   "stance": "unknown",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "flodhvisker-stammen": {
+   "name": "flodhvisker stammen",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    26
+   ],
+   "members": []
+  },
+  "skyggekompagniet": {
+   "name": "Skyggekompagniet",
+   "seat": null,
+   "stance": "enemy",
+   "type": "",
+   "status": "",
+   "leader": [],
+   "sessions": [
+    47
+   ],
+   "members": []
+  },
+  "draconkin": {
+   "name": "Draconkin",
+   "seat": null,
+   "stance": "unknown",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    43
+   ],
+   "members": []
+  },
+  "skyggefolket": {
+   "name": "skyggefolket",
+   "seat": null,
+   "stance": "unknown",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [
+    28,
+    32,
+    37
+   ],
+   "members": []
+  },
+  "court-of-baron-zhaarko": {
+   "name": "Court of Baron Zhaarko",
+   "seat": "region:eresby",
+   "stance": "enemy",
+   "type": "court",
+   "status": "active",
+   "leader": [
+    "baron-zhaarko-af-eresby"
+   ],
+   "sessions": [],
+   "members": [
+    "marie-louise-duvall-af-miragehill",
+    "baron-zhaarko",
+    "arakas-zhaarko",
+    "baron-zhaarko-af-eresby"
+   ]
+  },
+  "knights-of-the-river": {
+   "name": "Knights of the River",
+   "seat": null,
+   "stance": "unknown",
+   "type": "knightly-order",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "gron-huderne": {
+   "name": "grøn huderne",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "hvidhvalen": {
+   "name": "Hvidhvalen",
+   "seat": null,
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "knoglestammen": {
+   "name": "Knoglestammen",
+   "seat": "region:nordheim",
+   "stance": "neutral",
+   "type": "tribe",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    26,
+    27,
+    28,
+    43
+   ],
+   "members": [
+    "urza"
+   ]
+  },
+  "dvaergene": {
+   "name": "Dværgene",
+   "seat": null,
+   "stance": "neutral",
+   "type": "clan",
+   "status": "active",
+   "leader": [],
+   "sessions": [],
+   "members": []
+  },
+  "solvhanden": {
+   "name": "Sølvhånden",
+   "seat": null,
+   "stance": "neutral",
+   "type": "merchant-guild",
+   "status": "active",
+   "leader": [
+    "lord-chandler-virmingham"
+   ],
+   "sessions": [
+    20
+   ],
+   "members": [
+    "lord-chandler-virmingham",
+    "landon-forrester"
+   ]
+  },
+  "astley-byvagt": {
+   "name": "Astley Byvagt",
+   "seat": "astley",
+   "stance": "ally",
+   "type": "military-order",
+   "status": "active",
+   "leader": [],
+   "sessions": [
+    10
+   ],
+   "members": [
+    "vagtkaptajn-samuel",
+    "vagtkaptajn-ved-nord-distriktet-i-astley"
+   ]
+  },
+  "house-magdova": {
+   "name": "House Magdova",
+   "seat": "stirling",
+   "stance": "ally",
+   "type": "noble-house",
+   "status": "active",
+   "leader": [
+    "lord-adelston-magdova"
+   ],
+   "sessions": [
+    38
+   ],
+   "members": [
+    "lord-adelston-magdova",
+    "kasimer-leitner"
+   ]
+  },
+  "knights-of-the-realm": {
+   "name": "Knights of the Realm",
+   "seat": null,
+   "stance": "unknown",
+   "type": "knightly-order",
+   "status": "unknown",
+   "leader": [],
+   "sessions": [],
+   "members": []
   }
  },
  "threads": [
@@ -7906,8 +7906,8 @@
     "last": 2
    },
    {
-    "id": "duvall",
-    "title": "Duvall",
+    "id": "marie-louise-duvall-af-miragehill",
+    "title": "Marie Louise Duvall af Miragehill",
     "kind": "People",
     "sessions": [
      1,
@@ -7916,8 +7916,8 @@
     "last": 2
    },
    {
-    "id": "marie-louise-duvall-af-miragehill",
-    "title": "Marie Louise Duvall af Miragehill",
+    "id": "duvall",
+    "title": "Duvall",
     "kind": "People",
     "sessions": [
      1,
